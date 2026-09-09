@@ -1,0 +1,23 @@
+{
+  "name": "ms-service-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Microsoft 365 To Do verification through Softeria MCP",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "todo": "node src/todo.mjs",
+    "build": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File build.ps1",
+    "doctor": "node src/cli.mjs doctor",
+    "login": "node src/cli.mjs login",
+    "lists": "node src/cli.mjs lists",
+    "preview": "node src/cli.mjs preview",
+    "create-test": "node src/cli.mjs create-test",
+    "verify": "node src/cli.mjs verify",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "@softeria/ms-365-mcp-server": "0.151.0"
+  }
+}
