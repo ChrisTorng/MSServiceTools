@@ -1,5 +1,9 @@
 # MSServiceTools
 
+![Project preview](docs/project-preview.webp)
+
+Actual CLI dry run with a fictional task; no Microsoft account or data is modified.
+
 Local Microsoft To Do command-line tools using the Microsoft 365 MCP server (stdio) and Microsoft Graph.
 
 ## ToDo.exe
